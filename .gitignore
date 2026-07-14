@@ -1,0 +1,18 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# example output
+comparison.png
+
+# editor / os
+.DS_Store
+.idea/
+.vscode/
